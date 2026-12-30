@@ -1,6 +1,6 @@
 This is my personal account.
 
-I've been writing a lot of Rust recently, and have been enjoying it; specifically using the [Bevy Engine](https://bevy.org/). It's been refreshing to dive into the ECS paradigm, and it has definitely grown on me. I enjoy that it effectively enforces a composition over inheritance mindset, which has the added benefit of parallelizing well. 👌
+I've been writing a lot of Rust recently, and have been enjoying it; specifically using the [Bevy Engine](https://bevy.org/). It's been refreshing to dive into the ECS paradigm, which has definitely grown on me. I enjoy that it effectively enforces a composition over inheritance mindset, which has the added benefit of parallelizing well. 👌
 
 🤖 **My AI Philosophy:**
 
